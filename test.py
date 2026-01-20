@@ -1,1 +1,3 @@
-printf("hello world!")
+print("hello world!")
+
+print("Njn vasu")
